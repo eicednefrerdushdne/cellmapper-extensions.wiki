@@ -10,6 +10,7 @@ Beyond the primary functionality of triangulating towers, the website extension 
 ## Small Cell Filtering ##
 Small cells clutter up the map significantly. This feature allows you to check a box marking a tower as a small cell.
 This feature also adds an option to filter out small cells, with the default being to hide small cells.
+This feature depends on your local web server (`Start-PointServer.ps1`) running, as it stores the list of small cells the local SQLite database.
 
 ![image](https://user-images.githubusercontent.com/98231591/150723518-f661c1fb-528e-4c36-9a52-ffb03f62d37f.png)
 ![image](https://user-images.githubusercontent.com/98231591/150723787-48df731c-30b2-459a-98c4-978813b0de5a.png)
