@@ -13,3 +13,8 @@ This feature also adds an option to filter out small cells, with the default bei
 
 ![image](https://user-images.githubusercontent.com/98231591/150723518-f661c1fb-528e-4c36-9a52-ffb03f62d37f.png)
 ![image](https://user-images.githubusercontent.com/98231591/150723787-48df731c-30b2-459a-98c4-978813b0de5a.png)
+
+## PCI Filtering ##
+The existing PCI search is entirely useless, so this changes the PCI search box to filter the map to towers with a particular PCI.
+
+This also adds a link on each sector to filter to matching PCIs. This is useful when T-Mobile adds a tower split and keeps the same PCI.
