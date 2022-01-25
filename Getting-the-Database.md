@@ -30,5 +30,5 @@ Setting up the Automate flow
      <a    href="https://user-images.githubusercontent.com/98231591/150896587-4f5e92e0-2748-4c9d-a2ba-f128f7cc6dcf.png">
        <img src="https://user-images.githubusercontent.com/98231591/150896587-4f5e92e0-2748-4c9d-a2ba-f128f7cc6dcf.png" height="30%" width="30%" />
      </a>
-7. Unfortunately, the flow needs all the privileges it requests in order to exit Cellmapper, access the raw database, write to storage, and upload to Google Drive. Automate should request these permissions when you run the flow, and will prompt to install various Automate plugins.
+7. Unfortunately, the flow needs all the privileges it requests in order to exit Cellmapper, access the raw database, write to storage, and upload to Google Drive. Automate should request these permissions when you run the flow and will prompt to install various Automate plugins.
 
