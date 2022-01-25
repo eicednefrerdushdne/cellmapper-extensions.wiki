@@ -17,7 +17,7 @@ Setting up the Automate flow
 1. Root your phone
    * This copies the raw Cellmapper database directly from its working directory, and root access is needed to do that.
 2. Create a directory named `Cellmapper` at the root of your Google Drive account
-3. Install the Automate app from the Google Play Store
+3. Install [Automate](https://llamalab.com/automate/) from the [Google Play Store](https://play.google.com/store/apps/details?id=com.llamalab.automate)
 4. Download and import the `Upload Cellmapper.flo` flow into Automate
 5. Open the flow in editing mode, scroll to the bottom right, and open the flow step named `Upload GDrive "Cellmapper/" ++ N...`
 6. Change the Google account to your Google Account
