@@ -39,6 +39,8 @@ The flow only uploads the points which have been recorded since the last time th
    * If the flow exits Cellmapper, it will restart it after making a copy of the database.
 2. A database containing the points you recorded is uploaded to Google Drive, where you can access it.
 
+
+
 ## ADB Backup Script ##
 Unrooted and rooted phones
 
