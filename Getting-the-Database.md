@@ -1,12 +1,12 @@
 Before the data can be shown on the map, it must be copied from the phone and imported into a local database.
 
-## Getting the database ##
+## Overview ##
 There are two ways to retrieve the database from your phone
 
 * Rooted phone, [LlamaLab Automate](https://llamalab.com/automate/), and Google Drive
 * USB cable and ADB Backup
 
-### Automate Flow ###
+## Automate Flow ##
 Rooted phones only.
 
 An included Automate flow extracts the Cellmapper database and uploads it to Google Drive where it can be imported.
