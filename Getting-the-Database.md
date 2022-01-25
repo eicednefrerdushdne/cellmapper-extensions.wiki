@@ -33,7 +33,7 @@ The flow only uploads the points which have been recorded since the last time th
 7. Unfortunately, the flow needs all the privileges it requests in order to exit Cellmapper, access the raw database, write to storage, and upload to Google Drive. Automate should request these permissions when you run the flow and will prompt to install various Automate plugins.
    * Perhaps in the future, Automate will support exporting flows as text files rather than opaque binary blobs. This feature has been [planning to add](https://groups.google.com/g/automate-user/c/Vk1XEUgYdQE/m/h3cjBfpsAQAJ) planned since 2017 with no apparent progress.
 
-### Using the Automate flow ###
+### Operation ###
 1. Just run the flow and let it work
    * If Cellmapper is running, the flow will command it to exit
    * If the flow exits Cellmapper, it will restart it after making a copy of the database.
