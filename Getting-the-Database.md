@@ -22,13 +22,13 @@ Setting up the Automate flow
 5. Open the flow in editing mode, scroll to the bottom right, and open the flow step named `Upload GDrive "Cellmapper/" ++ N...`
 6. Change the Google account to your Google Account
    * <a    href="https://user-images.githubusercontent.com/98231591/150895051-4e942d63-301f-4f2f-ae64-03fb32a8cf22.png">
-       <img src="https://user-images.githubusercontent.com/98231591/150895051-4e942d63-301f-4f2f-ae64-03fb32a8cf22.png" height="20%" width="20%" />
+       <img src="https://user-images.githubusercontent.com/98231591/150895051-4e942d63-301f-4f2f-ae64-03fb32a8cf22.png" height="30%" width="30%" />
      </a>
      <a    href="https://user-images.githubusercontent.com/98231591/150895456-37c94b8a-69a3-4bfb-964b-7d4ec73a92f2.png">
-       <img src="https://user-images.githubusercontent.com/98231591/150895456-37c94b8a-69a3-4bfb-964b-7d4ec73a92f2.png" height="20%" width="20%" />
+       <img src="https://user-images.githubusercontent.com/98231591/150895456-37c94b8a-69a3-4bfb-964b-7d4ec73a92f2.png" height="30%" width="30%" />
      </a>
      <a    href="https://user-images.githubusercontent.com/98231591/150896587-4f5e92e0-2748-4c9d-a2ba-f128f7cc6dcf.png">
-       <img src="https://user-images.githubusercontent.com/98231591/150896587-4f5e92e0-2748-4c9d-a2ba-f128f7cc6dcf.png" height="20%" width="20%" />
+       <img src="https://user-images.githubusercontent.com/98231591/150896587-4f5e92e0-2748-4c9d-a2ba-f128f7cc6dcf.png" height="30%" width="30%" />
      </a>
 7. Unfortunately, the flow needs all the privileges it requests in order to exit Cellmapper, access the raw database, write to storage, and upload to Google Drive. Automate should request these permissions when you run the flow, and will prompt to install various Automate plugins.
 
